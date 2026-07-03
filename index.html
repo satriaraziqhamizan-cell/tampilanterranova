@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1400, initial-scale=1.0">
+<title>Galeri Tampilan TERRANOVA per Peran Pengguna</title>
+<link rel="icon" type="image/png" href="assets/terranova-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  body{padding:2.5rem 1.5rem 5rem;}
+  .lampiran-head{max-width:1000px; margin:0 auto 3.5rem; text-align:center;}
+  .lampiran-head img{width:60px; margin-bottom:.7rem;}
+  .lampiran-head h1{font-size:1.85rem; margin-bottom:.4rem;}
+  .lampiran-head p{color:var(--muted); max-width:64ch; margin:0 auto;}
+
+  .role-section{max-width:1500px; margin:0 auto 4.5rem;}
+  .role-title{
+    font-family:var(--font-display); font-size:1.55rem; font-weight:600;
+    margin-bottom:.5rem;
+  }
+  .role-desc{
+    color:var(--muted); max-width:90ch; margin:0 0 1.8rem; font-size:.92rem; line-height:1.6;
+    border-left:3px solid var(--regen-green); padding-left:1rem;
+  }
+  .viewport-title{
+    font-family:var(--font-mono); font-size:.78rem; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--regen-green); border-bottom:1px solid var(--line); padding-bottom:.6rem; margin:1.6rem 0 1.6rem;
+  }
+
+  .gallery-grid{display:flex; flex-wrap:wrap; gap:2rem; margin-bottom:1rem;}
+  .gallery-item{display:flex; flex-direction:column; align-items:center; gap:.55rem;}
+  .figure-label{
+    font-family:var(--font-mono); font-size:.68rem; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--muted-2);
+  }
+  .figure-title{font-family:var(--font-display); font-size:.95rem; font-weight:600; margin:0; text-align:center; max-width:280px;}
+
+  /* ---------- Browser frame (desktop screenshots) ---------- */
+  .browser-frame{
+    width:420px; border-radius:10px; overflow:hidden; background:var(--soil-black);
+    border:1px solid var(--line); box-shadow:0 16px 34px rgba(0,0,0,.45);
+  }
+  .browser-bar{
+    display:flex; align-items:center; gap:.4rem; padding:.55rem .7rem; background:var(--soil-brown);
+    border-bottom:1px solid var(--line);
+  }
+  .browser-bar .dot{width:9px; height:9px; border-radius:50%; display:inline-block;}
+  .dot.r{background:#c6573f;} .dot.y{background:#e8a33d;} .dot.g{background:#8fbf3f;}
+  .url-pill{
+    margin-left:.6rem; font-family:var(--font-mono); font-size:.68rem; color:var(--muted);
+    background:var(--soil-brown-2); border:1px solid var(--line); border-radius:12px; padding:.25em .8em;
+    flex:1;
+  }
+  .browser-img{display:block; width:100%; height:auto;}
+
+  /* ---------- Phone frame (mobile screenshots) ---------- */
+  .phone-frame{
+    width:230px; background:#0c0a08; border-radius:24px; padding:8px;
+    box-shadow:0 16px 34px rgba(0,0,0,.5), inset 0 0 0 1.5px #3a2f22; position:relative;
+  }
+  .phone-notch{
+    position:absolute; top:8px; left:50%; transform:translateX(-50%);
+    width:68px; height:13px; background:#0c0a08; border-radius:0 0 8px 8px; z-index:3;
+  }
+  .phone-screen{background:var(--soil-black); border-radius:17px; overflow:hidden;}
+  .phone-img{display:block; width:100%; height:auto;}
+
+  .top-cta{max-width:1000px; margin:0 auto 3rem; text-align:center;}
+
+  @media (max-width:600px){
+    .gallery-grid{justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="lampiran-head">
+    <img src="assets/terranova-icon.png" alt="Logo TERRANOVA">
+    <h1>Galeri Tampilan TERRANOVA per Peran Pengguna</h1>
+    <p>Seluruh gambar di bawah ini adalah <b>screenshot langsung dari aplikasi TERRANOVA yang sesungguhnya</b> (bukan rekaan/mockup), diambil per peran pengguna dan per ukuran layar, agar juri dapat langsung melihat bentuk asli aplikasi/website-nya sesuai deskripsi pada esai.</p>
+  </div>
+
+  <section class="role-section">
+    <h2 class="role-title">🌱 Tampilan untuk Petani</h2>
+    <p class="role-desc">Petani memantau kondisi lahannya lewat Digital Twin, menerima AI Recommendation & resep AI Regeneration Engine, melihat prediksi degradasi, menyesuaikan jadwal tanam dengan Climate Intelligence, serta mencatat data aktivitas tani secara partisipatif.</p>
+
+    <h3 class="viewport-title">💻 Tampilan Desktop / Laptop</h3>
+    <div class="gallery-grid desktop-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 1 · 💻 Desktop</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/dashboard</span>
+        </div>
+        <img src="assets/screens/petani/desktop/dashboard.jpg" alt="Dashboard" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 2 · 💻 Desktop</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/peta</span>
+        </div>
+        <img src="assets/screens/petani/desktop/peta.jpg" alt="Peta Digital Twin Lahan" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 3 · 💻 Desktop</span>
+      <h3 class="figure-title">Detail Lahan — Digital Twin</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/lahan</span>
+        </div>
+        <img src="assets/screens/petani/desktop/lahan.jpg" alt="Detail Lahan — Digital Twin" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 4 · 💻 Desktop</span>
+      <h3 class="figure-title">AI Recommendation</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/rekomendasi</span>
+        </div>
+        <img src="assets/screens/petani/desktop/rekomendasi.jpg" alt="AI Recommendation" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 5 · 💻 Desktop</span>
+      <h3 class="figure-title">AI Regeneration Engine</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/regenerasi</span>
+        </div>
+        <img src="assets/screens/petani/desktop/regenerasi.jpg" alt="AI Regeneration Engine" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 6 · 💻 Desktop</span>
+      <h3 class="figure-title">Prediksi Degradasi</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/prediksi</span>
+        </div>
+        <img src="assets/screens/petani/desktop/prediksi.jpg" alt="Prediksi Degradasi" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 7 · 💻 Desktop</span>
+      <h3 class="figure-title">Climate Intelligence</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/iklim</span>
+        </div>
+        <img src="assets/screens/petani/desktop/iklim.jpg" alt="Climate Intelligence" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 8 · 💻 Desktop</span>
+      <h3 class="figure-title">Carbon Mapping</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/karbon</span>
+        </div>
+        <img src="assets/screens/petani/desktop/karbon.jpg" alt="Carbon Mapping" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 9 · 💻 Desktop</span>
+      <h3 class="figure-title">Input Data Partisipatif Petani</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/input</span>
+        </div>
+        <img src="assets/screens/petani/desktop/input.jpg" alt="Input Data Partisipatif Petani" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 10 · 💻 Desktop</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/notifikasi</span>
+        </div>
+        <img src="assets/screens/petani/desktop/notifikasi.jpg" alt="Notifikasi" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 11 · 💻 Desktop</span>
+      <h3 class="figure-title">Edukasi & Literasi Digital</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/edukasi</span>
+        </div>
+        <img src="assets/screens/petani/desktop/edukasi.jpg" alt="Edukasi & Literasi Digital" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 12 · 💻 Desktop</span>
+      <h3 class="figure-title">Komunitas</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/komunitas</span>
+        </div>
+        <img src="assets/screens/petani/desktop/komunitas.jpg" alt="Komunitas" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 13 · 💻 Desktop</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/profil</span>
+        </div>
+        <img src="assets/screens/petani/desktop/profil.jpg" alt="Profil Pengguna" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    </div>
+
+    <h3 class="viewport-title">📱 Tampilan Mobile (HP)</h3>
+    <div class="gallery-grid phone-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 14 · 📱 Mobile</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/dashboard.jpg" alt="Dashboard" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 15 · 📱 Mobile</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/peta.jpg" alt="Peta Digital Twin Lahan" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 16 · 📱 Mobile</span>
+      <h3 class="figure-title">Detail Lahan — Digital Twin</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/lahan.jpg" alt="Detail Lahan — Digital Twin" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 17 · 📱 Mobile</span>
+      <h3 class="figure-title">AI Recommendation</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/rekomendasi.jpg" alt="AI Recommendation" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 18 · 📱 Mobile</span>
+      <h3 class="figure-title">AI Regeneration Engine</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/regenerasi.jpg" alt="AI Regeneration Engine" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 19 · 📱 Mobile</span>
+      <h3 class="figure-title">Prediksi Degradasi</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/prediksi.jpg" alt="Prediksi Degradasi" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 20 · 📱 Mobile</span>
+      <h3 class="figure-title">Climate Intelligence</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/iklim.jpg" alt="Climate Intelligence" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 21 · 📱 Mobile</span>
+      <h3 class="figure-title">Carbon Mapping</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/karbon.jpg" alt="Carbon Mapping" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 22 · 📱 Mobile</span>
+      <h3 class="figure-title">Input Data Partisipatif Petani</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/input.jpg" alt="Input Data Partisipatif Petani" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 23 · 📱 Mobile</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/notifikasi.jpg" alt="Notifikasi" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 24 · 📱 Mobile</span>
+      <h3 class="figure-title">Edukasi & Literasi Digital</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/edukasi.jpg" alt="Edukasi & Literasi Digital" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 25 · 📱 Mobile</span>
+      <h3 class="figure-title">Komunitas</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/komunitas.jpg" alt="Komunitas" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 26 · 📱 Mobile</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/petani/mobile/profil.jpg" alt="Profil Pengguna" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+  <section class="role-section">
+    <h2 class="role-title">🏛️ Tampilan untuk Pemerintah / Dinas</h2>
+    <p class="role-desc">Pemerintah/Dinas melihat data agregat kesehatan tanah lintas wilayah lewat Dashboard Nasional, memantau wilayah kritis, mensimulasikan dampak kebijakan (mis. subsidi biochar), dan mengekspor laporan untuk pengambilan keputusan.</p>
+
+    <h3 class="viewport-title">💻 Tampilan Desktop / Laptop</h3>
+    <div class="gallery-grid desktop-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 27 · 💻 Desktop</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/dashboard</span>
+        </div>
+        <img src="assets/screens/pemerintah/desktop/dashboard.jpg" alt="Dashboard" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 28 · 💻 Desktop</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/peta</span>
+        </div>
+        <img src="assets/screens/pemerintah/desktop/peta.jpg" alt="Peta Digital Twin Lahan" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 29 · 💻 Desktop</span>
+      <h3 class="figure-title">Dashboard Nasional</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/nasional</span>
+        </div>
+        <img src="assets/screens/pemerintah/desktop/nasional.jpg" alt="Dashboard Nasional" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 30 · 💻 Desktop</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/notifikasi</span>
+        </div>
+        <img src="assets/screens/pemerintah/desktop/notifikasi.jpg" alt="Notifikasi" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 31 · 💻 Desktop</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/profil</span>
+        </div>
+        <img src="assets/screens/pemerintah/desktop/profil.jpg" alt="Profil Pengguna" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    </div>
+
+    <h3 class="viewport-title">📱 Tampilan Mobile (HP)</h3>
+    <div class="gallery-grid phone-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 32 · 📱 Mobile</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/pemerintah/mobile/dashboard.jpg" alt="Dashboard" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 33 · 📱 Mobile</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/pemerintah/mobile/peta.jpg" alt="Peta Digital Twin Lahan" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 34 · 📱 Mobile</span>
+      <h3 class="figure-title">Dashboard Nasional</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/pemerintah/mobile/nasional.jpg" alt="Dashboard Nasional" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 35 · 📱 Mobile</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/pemerintah/mobile/notifikasi.jpg" alt="Notifikasi" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 36 · 📱 Mobile</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/pemerintah/mobile/profil.jpg" alt="Profil Pengguna" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+  <section class="role-section">
+    <h2 class="role-title">🔬 Tampilan untuk Peneliti / Akademisi</h2>
+    <p class="role-desc">Peneliti/Akademisi mengakses status dataset (satelit, IoT, drone, klimatologi), memvalidasi akurasi model AI, serta menganalisis tren degradasi, iklim, dan karbon di tingkat lahan maupun nasional.</p>
+
+    <h3 class="viewport-title">💻 Tampilan Desktop / Laptop</h3>
+    <div class="gallery-grid desktop-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 37 · 💻 Desktop</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/dashboard</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/dashboard.jpg" alt="Dashboard" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 38 · 💻 Desktop</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/peta</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/peta.jpg" alt="Peta Digital Twin Lahan" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 39 · 💻 Desktop</span>
+      <h3 class="figure-title">Detail Lahan — Digital Twin</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/lahan</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/lahan.jpg" alt="Detail Lahan — Digital Twin" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 40 · 💻 Desktop</span>
+      <h3 class="figure-title">Prediksi Degradasi</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/prediksi</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/prediksi.jpg" alt="Prediksi Degradasi" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 41 · 💻 Desktop</span>
+      <h3 class="figure-title">Climate Intelligence</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/iklim</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/iklim.jpg" alt="Climate Intelligence" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 42 · 💻 Desktop</span>
+      <h3 class="figure-title">Carbon Mapping</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/karbon</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/karbon.jpg" alt="Carbon Mapping" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 43 · 💻 Desktop</span>
+      <h3 class="figure-title">Dashboard Nasional</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/nasional</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/nasional.jpg" alt="Dashboard Nasional" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 44 · 💻 Desktop</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/notifikasi</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/notifikasi.jpg" alt="Notifikasi" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 45 · 💻 Desktop</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="url-pill">terranova.id/profil</span>
+        </div>
+        <img src="assets/screens/peneliti/desktop/profil.jpg" alt="Profil Pengguna" class="browser-img" loading="lazy">
+      </div>
+    </div>
+    </div>
+
+    <h3 class="viewport-title">📱 Tampilan Mobile (HP)</h3>
+    <div class="gallery-grid phone-grid">
+      
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 46 · 📱 Mobile</span>
+      <h3 class="figure-title">Dashboard</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/dashboard.jpg" alt="Dashboard" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 47 · 📱 Mobile</span>
+      <h3 class="figure-title">Peta Digital Twin Lahan</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/peta.jpg" alt="Peta Digital Twin Lahan" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 48 · 📱 Mobile</span>
+      <h3 class="figure-title">Detail Lahan — Digital Twin</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/lahan.jpg" alt="Detail Lahan — Digital Twin" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 49 · 📱 Mobile</span>
+      <h3 class="figure-title">Prediksi Degradasi</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/prediksi.jpg" alt="Prediksi Degradasi" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 50 · 📱 Mobile</span>
+      <h3 class="figure-title">Climate Intelligence</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/iklim.jpg" alt="Climate Intelligence" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 51 · 📱 Mobile</span>
+      <h3 class="figure-title">Carbon Mapping</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/karbon.jpg" alt="Carbon Mapping" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 52 · 📱 Mobile</span>
+      <h3 class="figure-title">Dashboard Nasional</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/nasional.jpg" alt="Dashboard Nasional" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 53 · 📱 Mobile</span>
+      <h3 class="figure-title">Notifikasi</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/notifikasi.jpg" alt="Notifikasi" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <span class="figure-label">Gambar 54 · 📱 Mobile</span>
+      <h3 class="figure-title">Profil Pengguna</h3>
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <img src="assets/screens/peneliti/mobile/profil.jpg" alt="Profil Pengguna" class="phone-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+<p class="divider-note" style="text-align:center; color:var(--muted-2); font-size:.8rem; margin-top:1rem;">— Selesai · seluruh tampilan diambil langsung dari aplikasi TERRANOVA asli, dikelompokkan per peran pengguna —</p>
+
+</body>
+</html>
